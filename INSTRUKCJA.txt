@@ -1,0 +1,23 @@
+KURS SQL – instalacja na Samsungu Galaxy S24 (działa potem bez internetu)
+
+Android instaluje aplikacje PWA tylko z adresu https://, dlatego pliki trzeba RAZ wrzucić
+na darmowy hosting. Najprościej przez GitHub Pages (wystarczy darmowe konto GitHub):
+
+1. Rozpakuj ten plik .zip na komputerze.
+2. Wejdź na github.com, zaloguj się i kliknij „New repository”.
+   Nazwa: kurs-sql, widoczność: Public. Kliknij „Create repository”.
+3. Kliknij „uploading an existing file” i przeciągnij WSZYSTKIE pliki z folderu
+   (index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png). Kliknij „Commit changes”.
+4. W repozytorium: Settings → Pages → Branch: main, folder: / (root) → Save.
+5. Po 1–2 minutach aplikacja będzie pod adresem:
+   https://TWOJ-LOGIN.github.io/kurs-sql/
+6. Na telefonie otwórz ten adres w Chrome (z internetem) i poczekaj, aż strona się załaduje.
+7. Menu ⋮ → „Dodaj do ekranu głównego” albo „Zainstaluj aplikację”.
+   (W Samsung Internet: menu → „Dodaj stronę do” → „Ekran startowy”.)
+8. Gotowe. Ikona „Kurs SQL” działa także w trybie samolotowym.
+
+Postępy zapisują się w telefonie (IndexedDB). Kopię postępów możesz przenieść
+na inne urządzenie w Ustawieniach aplikacji („Kopiuj kopię” / „Wklej kopię”).
+
+Aktualizacja: podmień pliki w repozytorium. Telefon pobierze nową wersję
+przy najbliższym otwarciu z internetem, a postępy zostaną.
